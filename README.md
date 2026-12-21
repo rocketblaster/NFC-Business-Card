@@ -8,6 +8,7 @@ How to use it? Firmware is planned to be flashed to link somewhere, but I'm not 
 ## Render
 ### Front
 <img width="1271" height="801" alt="image" src="https://github.com/user-attachments/assets/22f52b59-8e4b-4485-b587-bc1f8da93671" />
+
 ### Back
 <img width="1271" height="801" alt="image" src="https://github.com/user-attachments/assets/927eeabc-4c3c-41a3-aac1-18078e18b656" />
 
